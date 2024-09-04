@@ -8,7 +8,3 @@ Traveling towards another player's settlement allows you to spy on it.
 ### To Keep in Mind:
 
 Spying loads a copy of the other player's last saved state, meaning that nothing you do while in this mode will affect their actual game.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord](https://discord.gg/yUF2ec8Vt8) server.
