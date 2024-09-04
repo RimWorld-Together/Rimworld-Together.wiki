@@ -32,8 +32,8 @@ The server owner can set a silver fee for building roads and enable or disable r
 
 All in-game roads are available for construction, including:
 
-* Dirt Path
-* Dirt Road
-* Stone Road
-* Asphalt Path
-* Asphalt Highway
+* Dirt Path.
+* Dirt Road.
+* Stone Road.
+* Asphalt Path.
+* Asphalt Highway.
