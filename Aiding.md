@@ -9,7 +9,3 @@ Players can assist each other directly using the `aid` feature, which allows sen
 
 1. **Cooldown Timer**: If the server has the setting enabled, there is a 1-hour cooldown period before you can aid the same player again. This setting can be adjusted in the `ServerConfig.json` file inside the `Core` folder of the server.
 2. **Online Requirement**: The target player must be online to receive aid.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
