@@ -27,7 +27,3 @@ To add new events, you'll have to investigate around the mod that adds the event
 - **Cooldown Period**: If the server has the setting enabled, there is a 1-hour cooldown before the same player can be targeted again. This can be adjusted in the `ServerConfig.json` file inside the `Core` folder.
 - **Silver Requirement**: The player triggering the event must carry enough silver to cover the event fee.
 - **Target Must Be Online**: The target player must be online for the event to be triggered.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
