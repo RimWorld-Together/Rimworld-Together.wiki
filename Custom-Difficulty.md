@@ -39,7 +39,3 @@ By doing this, you'll ensure that custom difficulty settings are turned off and 
     - Alternatively, locate the `DifficultyValues.json` file in the "Core" subfolder of your server folder and set `"UseCustomDifficulty"` to `true`.
 
 By following these steps, you ensure that your custom difficulty settings are applied to the server.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
