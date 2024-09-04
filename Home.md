@@ -82,7 +82,3 @@ DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://
 ### WorldConfig File
 
 - **Purpose**: Stores world data. Avoid editing this file while the server is running.
-
-## Troubleshooting
-
-For additional help and information, join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
