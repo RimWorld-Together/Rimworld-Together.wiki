@@ -25,7 +25,3 @@ With this mod, players can create customizable sites on the world map to enhance
 * **Food Processor**: Produces simple meals. Costs 1000 silver for personal sites and 2000 silver for faction sites. Rewards 50 simple meals.
 
 These default values can be customized by the server owner. Sites generate resources every 30 minutes of gameplay, depending on the type of site. Adjust the cost and reward settings to suit your server's needs and balance.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord](https://discord.gg/yUF2ec8Vt8) server.
