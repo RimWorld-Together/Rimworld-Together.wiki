@@ -24,7 +24,3 @@ Traveling towards another player's settlement allows you to visit it in various 
 
 1. **Chilling Spots**:
    - Designate areas for your pawns to relax during offline periods, useful for player visits.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
