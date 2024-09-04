@@ -38,7 +38,3 @@ Factions have different roles with varying permissions:
 - **Owner**: The highest rank with all possible permissions.
 - **Moderator**: Intermediate member with permissions to construct sites and kick members.
 - **Member**: Basic faction member with no special privileges.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
