@@ -55,10 +55,6 @@ This process is essential for allowing external server access, particularly for 
 
 ---
 
-# Additional Notes
-
-Please head over to the [Mods section](https://rimworldtogether.github.io/Guide/selfhosting/mods.html) of the guide to finish setting up your server's mods
-
 ## Troubleshooting
 
 For additional support or to discuss mod-related issues, join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
