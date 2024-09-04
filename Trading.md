@@ -35,7 +35,3 @@ With this mod, players can trade with each other in various ways!
 - **Transfer Drop Spots**: Designate spots on the map for received items to land. These spots are found in the build menu and ensure that your traded items spawn at a specific location.
 
 Trade efficiently and enjoy the collaborative experience of sharing resources in RimWorld!
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord](https://discord.gg/yUF2ec8Vt8) server.
