@@ -52,9 +52,3 @@ This process is essential for allowing external server access, particularly for 
    sudo firewall-cmd --reload
    ```
 5. **Join the Server**: Use your public IP to connect, ensuring everything is configured properly.
-
----
-
-## Troubleshooting
-
-For additional support or to discuss mod-related issues, join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
