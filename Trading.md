@@ -1,6 +1,6 @@
 With this mod, players can trade with each other in various ways!
 
-### Trading Overview:
+## Trading Overview:
 
 - **Transferable Items**: Almost everything in the game, including humans and animals, can be transferred. However, certain mod-specific items may cause issues or be untransferable due to their complexity. Use common sense and have fun!
 - **Initiating Trades**: Create a caravan and travel to another player's settlement. Click the transfer button to open a trade window, where you can select items for gifting or trading. Both players must be online for gifting and trading.
