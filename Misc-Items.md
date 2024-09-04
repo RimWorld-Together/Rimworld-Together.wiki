@@ -15,9 +15,3 @@ The defense spot is a strategic location where your pawns will hold their positi
 ## Hitching Spot
 
 The hitching spot is used to tie animals and form caravans, preventing animals from wandering during encounters away from home.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
-
-For a better understanding of how these items function during raids, refer to the [Raiding](https://rimworldtogether.github.io/Guide/features/raiding.html) section.
