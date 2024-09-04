@@ -24,7 +24,3 @@ Traveling towards another player's settlement allows you to raid it in various w
 
 1. **Defense Spots**:
    - Set up defense spots in the build menu. These spots designate areas where your pawns will defend your base and wander while offline.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
