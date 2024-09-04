@@ -14,7 +14,3 @@ To engage in the global market, follow these steps:
 - **Item Trading Only**: The global market can only be used to trade items, not pawns or any sentient beings.
 - **Delivery Location**: Items bought from the global market will arrive at the selected settlement at the `Transfer spot` location. If there is no transfer spot, items will appear in the middle of the map.
 - **Receiving Silver**: When selling items on the global market, the received silver will be delivered to the selected settlement at the `Transfer spot` location. If no transfer spot is available, the silver will be placed in the middle of the map.
-
-## Troubleshooting
-
-For additional troubleshooting assistance, please join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
