@@ -1,6 +1,6 @@
 Traveling towards another player's settlement allows you to spy on it.
 
-### How to Use:
+## How to Use:
 
 1. Move a caravan to the settlement of the player you want to spy on.
 2. If the player is online, spying is not possible. If the player is offline, you can start spying by clicking the "Spy" button.
