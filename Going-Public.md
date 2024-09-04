@@ -32,9 +32,6 @@ For local network connections without internet:
 3. **Enable Device Communication**: In your router settings, ensure that devices on your network are allowed to communicate with each other.
 4. **Join the Server**: Connect using the private IP address. Ensure your firewall settings allow traffic on the server port.
 
-## Troubleshooting
-For additional support, join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
-
 ---
 
 ## Linux Server Setup and Management Guide for RimWorld Together
