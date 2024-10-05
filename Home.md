@@ -33,16 +33,11 @@ DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://
 
 ### ActionValues File
 
-- **Purpose**: Adjust the cost in silver for specific actions in the game, such as spying on other players.
+- **Purpose**: Adjust the values for specific actions inside the server.
 
 ### DifficultyValues File
 
 - **Purpose**: Configure custom difficulty settings.
-- **Key Settings**:
-  - `UseCustomDifficulty`: Enable or disable custom difficulty.
-  - `ThreatScale`: Intensity of threats.
-  - `AllowBigThreats`, `AllowViolentQuests`, `AllowIntroThreats`: Control whether large threats, violent quests, and intro threats are allowed.
-  - Additional settings for crop yield, research speed, and raid loot.
 
 ### Market File
 
@@ -50,9 +45,7 @@ DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://
 
 ### RoadValues File
 
-- **Purpose**: Defines types of roads and their costs.
-  - `AllowDirtPath`, `AllowStoneRoad`, `AllowAsphaltPath`: Specifies which roads are permitted.
-  - `DirtPathCost`, `StoneRoadCost`, `AsphaltHighwayCost`: Sets the construction cost for each road type.
+- **Purpose**: Defines types of roads and their costs and allowance.
 
 ### ServerConfig File
 
