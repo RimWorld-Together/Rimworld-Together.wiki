@@ -33,16 +33,7 @@ DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://
 
 ### ServerConfig File
 
-- **Purpose**: Configure server settings.
-  - `IP`: The server’s IP address (use `0.0.0.0` if unsure).
-  - `Port`: Port used by the server (default is `25555`).
-  - `MaxPlayers`: Maximum number of simultaneous players.
-  - `MaxTimeoutInMS`: Time a client can be unresponsive before disconnection (in milliseconds).
-  - `VerboseLogs`, `ExtremeVerboseLogs`, `DisplayChatInConsole`: Manage logging and chat display settings. Useful for debugging and troubleshooting.
-  - `UseUPnP`: Enables or disables UPnP for automatic port forwarding.
-  - `SyncLocalSave`: Synchronizes local saves with the server.
-  - `AllowCustomScenarios`: Determines if custom scenarios are allowed.
-  - `TemporalActivityProtection`, `TemporalEventProtection`, `TemporalAidProtection`: Configures protection against specific temporal activities, events, and aid.
+- **Purpose**: Configure server settings, values and behaviours.
 
 ### ActionValues File
 
@@ -54,7 +45,7 @@ DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://
 
 ### Market File
 
-- **Purpose**: Allows players to list and buy items globally. Requires a comms console to be used in-game.
+- **Purpose**: Allows players to list and buy items globally.
 
 ### RoadValues File
 
@@ -62,7 +53,7 @@ DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://
 
 ### ServerValues File
 
-- **Purpose**: Allows or disallows custom scenarios (e.g., crashlanded, mechanitor).
+- **Purpose**: Allows or disallows custom scenarios.
 
 ### SiteValues File
 
