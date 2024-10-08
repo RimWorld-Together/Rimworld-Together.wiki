@@ -25,10 +25,6 @@ This guide will help you set up your own server with our mod. Follow these steps
 - **Initial Setup**  
    The first player to connect will be responsible for creating the world. It’s recommended to generate the world with the minimum enforced modlist to avoid potential issues.
 
-## DLCs
-
-DLC files, available as `Extras.zip`, can be found on our [GitHub Page](https://github.com/RimworldTogether/Rimworld-Together) and are intended for server-side use only. Treat DLCs as mods.
-
 ## Configuration Files
 
 ### ServerConfig File
