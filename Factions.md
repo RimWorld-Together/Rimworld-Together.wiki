@@ -13,7 +13,7 @@ To create a faction, follow these steps:
 Having a faction allows you to invite other players, unlocking the following benefits:
 
 - **Distinct Color Coding**: Faction members' settlements and sites will be displayed in a different color than those of other players.
-- **Faction Sites**: Enables the construction of `faction sites` instead of normal ones, providing additional benefits. [Learn more about faction sites here](https://rimworldtogether.github.io/Guide/features/sites.html).
+- **Faction Sites**: Enables the construction of `faction sites` instead of normal ones, providing additional benefits. [Learn more about faction sites here](https://github.com/Byte-Nova/Rimworld-Together/wiki/Sites).
 
 ## Inviting Players to the Faction
 
