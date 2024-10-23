@@ -18,7 +18,7 @@ This guide will help you set up your own server with our mod. Follow these steps
    Open the folder and run the server application. A terminal window will open, and the server should start automatically.
 
 3. **Join the Server**  
-   Connect to your server through the in-game menu using the address `127.0.0.1` and the default port `25555`. For detailed joining instructions, refer to our [Going Public page](https://github.com/RimworldTogether/Guide/wiki/Going-Public).
+   Connect to your server through the in-game menu using the address `127.0.0.1` and the default port `25555`. For detailed joining instructions, refer to our [Going Public page](https://github.com/Byte-Nova/Rimworld-Together/wiki/Going-Public).
 
 ### World Creation
 
