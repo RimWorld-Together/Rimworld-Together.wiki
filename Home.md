@@ -53,7 +53,7 @@ This guide will help you set up your own server with our mod. Follow these steps
 
 ### SiteValues File
 
-- **Purpose**: Adjusts costs and production values for various site types. More information can be found on our [Site Page](https://github.com/RimworldTogether/Guide/wiki/Sites).
+- **Purpose**: Adjusts costs and production values for various site types. More information can be found on our [Sites Page](https://github.com/Byte-Nova/Rimworld-Together/wiki/Sites).
 
 ### Whitelist File
 
