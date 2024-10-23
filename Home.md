@@ -5,7 +5,7 @@ This guide will help you set up your own server with our mod. Follow these steps
 ## Installation
 
 1. **Download Server Files**  
-   Visit our [GitHub Page](https://github.com/RimworldTogether/Rimworld-Together/releases/latest) and download the server files. Choose the version compatible with your operating system (Linux or Windows). Please note that macOS is not supported, and there are no plans to support it in the future.
+   Visit our [GitHub Page](https://github.com/Byte-Nova/Rimworld-Together/releases/latest) and download the server files. Choose the version compatible with your operating system (Linux or Windows). Please note that macOS is not supported, and there are no plans to support it in the future.
 
 ## QuickStart
 
