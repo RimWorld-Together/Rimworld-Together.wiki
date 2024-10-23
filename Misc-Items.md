@@ -11,7 +11,3 @@ The chill spot provides a designated area where your pawns will rest whenever an
 ## Defense Spot
 
 The defense spot is a strategic location where your pawns will hold their position whenever another player raids your settlement while you are offline. Pawns will stay at this spot until the raid begins, after which they will switch to NPC raid stances and engage the raiders.
-
-## Hitching Spot
-
-The hitching spot is used to tie animals and form caravans, preventing animals from wandering during encounters away from home.
