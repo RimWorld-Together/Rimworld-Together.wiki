@@ -25,44 +25,6 @@ This guide will help you set up your own server with our mod. Follow these steps
 - **Initial Setup**  
    The first player to connect will be responsible for creating the world. It’s recommended to generate the world with the minimum enforced modlist to avoid potential issues.
 
-## Configuration Files
-
-### ServerConfig File
-
-- **Purpose**: Configure server settings, values and behaviours.
-
-### ActionValues File
-
-- **Purpose**: Adjust the values for specific actions inside the server.
-
-### DifficultyValues File
-
-- **Purpose**: Configure custom difficulty settings.
-
-### Market File
-
-- **Purpose**: Allows players to list and buy items globally.
-
-### RoadValues File
-
-- **Purpose**: Defines types of roads and their costs and allowance.
-
-### ServerValues File
-
-- **Purpose**: Allows or disallows custom scenarios.
-
-### SiteValues File
-
-- **Purpose**: Adjusts costs and production values for various site types. More information can be found on our [Sites Page](https://github.com/Byte-Nova/Rimworld-Together/wiki/Sites).
-
-### Whitelist File
-
-- **Purpose**: Configure player access using a whitelist. Add in-game usernames to the list.
-
-### WorldConfig File
-
-- **Purpose**: Stores world data. Avoid editing this file while the server is running.
-
 ## Troubleshooting
 
 For additional help and information, join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
