@@ -1,6 +1,6 @@
 With this mod, players can create customizable sites on the world map to enhance their gameplay in RimWorld. Sites are structures that provide valuable resources over time.
 
-## Creating a site
+## How to use
 
 1. Move a caravan to a free space on the map.
 2. Use the "Site" button to start the creation process.
