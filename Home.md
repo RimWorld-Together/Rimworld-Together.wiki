@@ -23,7 +23,7 @@ This guide will help you set up your own server with our mod. Follow these steps
 ### World Creation
 
 - **Initial Setup**  
-   The first player to connect will be responsible for creating the world. It’s recommended to generate the world with the minimum enforced modlist to avoid potential issues.
+   The first player to connect will be responsible for ``creating the world``. It’s recommended to generate the world with the minimum enforced modlist to avoid potential issues. From here, ``storytellers``, ``scenarios``, and even ``difficulty`` can be configured to be used by other players.
 
 ## Troubleshooting
 
