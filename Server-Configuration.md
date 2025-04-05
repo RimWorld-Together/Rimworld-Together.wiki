@@ -60,7 +60,7 @@ These settings are for managing the internal working of the server.
 * Port: The local port you want to bind to. Remember to port forward!
 * MaxPlayers: The maximum amount of players that can connect at once.
 * EnableServerBrowser: Allows your server to be visible on the server browser (Not released yet).
-* PublicEndPoint: Your public facing ip address / DNS / Domain.
+* PublicEndPoint: Your public facing ip address / DNS / Domain. (Used by the server browser).
 * VerboseLogs: More descriptive error messages.
 * ExtremeVerboseLogs: Logs a lot of information. Useful for bug reporting.
 * UseUpnp: Enables your server to use UpnP if your router supports it.
@@ -70,7 +70,7 @@ These settings are for managing the internal working of the server.
 * TemporalAidProtection: Cooldown between receiving player-sent aid.
 * TemporalSpyProtection: Cooldown between spying attemps.
 
-### SiteCOnfig.json
+### SiteConfig.json
 These settings are for managing how your sites behave:
 * DefName: Internal code name for your sites. Do not touch unless you know what you are doing.
 * DefNameCost: Internal name of the item you want to add to the cost of the site. Can support multiple inputs
