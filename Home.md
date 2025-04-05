@@ -25,6 +25,8 @@ This guide will help you set up your own server with our mod. Follow these steps
 - **Initial Setup**  
    The first player to connect will be responsible for ``creating the world``. It’s recommended to generate the world with the minimum enforced modlist to avoid potential issues. From here, ``storytellers``, ``scenarios``, and even ``difficulty`` can be configured to be used by other players.
 
+### Additional configuration.
+   Need help with a particular configuration? You can find information about all the configuration on this [page](https://github.com/RimWorld-Together/Rimworld-Together/wiki/Server-Configuration).
 ## Troubleshooting
 
 For additional help and information, join our [Discord Server](https://discord.gg/yUF2ec8Vt8).
