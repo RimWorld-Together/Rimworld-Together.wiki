@@ -7,7 +7,7 @@ You can enable the in game admin panel using dev mode and navigating to the menu
 To make yourself an admin, do:
 1. Enter "deeplist" in the server console.
 2. Find your user, and note down the UID of your user.
-3. User the "op" command with your UID.
+3. Use the "op" command with your UID.
 4. Log in the server and you should be able to enable dev mode.
 
 ## Configs Folder
