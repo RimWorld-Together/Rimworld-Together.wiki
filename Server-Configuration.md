@@ -54,12 +54,12 @@ These settings are for enforcing a specific scenario. Configurable at server cre
 
 ### ServerConfig.json
 These settings are for managing the internal working of the server.
-* Name: The name of your server.
-* Description: The description of your server.
+* Name: The name of your server. Max of 40 characters.
+* Description: The description of your server. Max of 200 characters.
 * IP: The local network inferface your want to bind to. Leaving it to 0.0.0.0 is recommended.
 * Port: The local port you want to bind to. Remember to port forward!
 * MaxPlayers: The maximum amount of players that can connect at once.
-* EnableServerBrowser: Allows your server to be visible on the server browser (Not released yet).
+* EnableServerBrowser: Allows your server to be visible on the server browser.
 * PublicEndPoint: Your public facing ip address / DNS / Domain. (Used by the server browser).
 * VerboseLogs: More descriptive error messages.
 * ExtremeVerboseLogs: Logs a lot of information. Useful for bug reporting.
