@@ -16,6 +16,7 @@ Port forwarding enables external access to your server. Here's how to configure 
 
 5. **Join the Server**: Use your public IP (discoverable via [WhatIsMyIPAddress](https://whatismyipaddress.com/)) to connect. Ensure the server is operational and the setup is correct.
 
+For more information, you can visit this noip generic port forwarding guide [here](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide).
 ## VPN Tunneling (Windows Only)
 Use a VPN to simplify server sharing without complex router configurations:
 
