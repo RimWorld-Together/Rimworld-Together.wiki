@@ -9,6 +9,7 @@ This guide will help you troubleshoot common issues regarding your Rimworld Toge
 * Make sure the IP listed in `ServerConfigs.json` is set to `"0.0.0.0"`. If you aren't familiar with how to edit that file, see [here](https://github.com/RimWorld-Together/Rimworld-Together/wiki/Server-Configuration#serverconfigjson).
 * Make sure you are trying to connect using the local ipv4 adress of the host computer. On Windows, you can find that ip by typing `IpConfig` in a command prompt.
 * Make sure your server and client version match. You can find your client version on the main menu in the top left.
+* Make sure Rimworld Together is allowed through the firewall.
 
 # Can't connect through the internet.
 * Make sure your port forward is active. You can check if your port is open [here](https://ismyportopen.com/). If you aren't sure what port forwarding is, go check our [Going Public](https://github.com/RimWorld-Together/Rimworld-Together/wiki/Going-Public#port-forwarding-advanced) page.
